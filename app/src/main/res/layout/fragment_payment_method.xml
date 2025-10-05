@@ -1,0 +1,44 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/paymentForm"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/backgroundLight">
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnCash"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="نقداً عند الاستلام"
+        android:textAllCaps="false"
+        android:textColor="@color/backgroundColor"
+        android:backgroundTint="@color/primaryColor"
+        android:layout_marginBottom="8dp"
+        app:cornerRadius="12dp"
+        app:iconGravity="textStart"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnCard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="بطاقة ائتمان"
+        android:textAllCaps="false"
+        android:textColor="@color/backgroundColor"
+        android:backgroundTint="@color/accentColor"
+        android:layout_marginBottom="8dp"
+        app:cornerRadius="12dp"
+        app:iconGravity="textStart"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnPaypal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="بايبال"
+        android:textAllCaps="false"
+        android:textColor="@color/backgroundColor"
+        android:backgroundTint="@color/primaryDarkColor"
+        app:cornerRadius="12dp"
+        app:iconGravity="textStart"/>
+</LinearLayout>

@@ -1,0 +1,23 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- الخلفية -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@android:color/transparent" />
+        </shape>
+    </item>
+
+    <corners
+        android:topLeftRadius="16dp"
+        android:topRightRadius="16dp"
+        android:bottomLeftRadius="16dp"
+        android:bottomRightRadius="16dp"/>
+    <!-- الحد اليساري -->
+    <item android:gravity="left"> <!-- استبدل بـ start لو بدك RTL -->
+        <shape android:shape="rectangle">
+            <size android:width="4dp"/> <!-- سماكة الحد -->
+            <solid android:color="#FF5722"/> <!-- لون الحد -->
+        </shape>
+    </item>
+
+</layer-list>
